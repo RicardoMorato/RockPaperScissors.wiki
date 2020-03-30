@@ -2,4 +2,4 @@
 
 **Version:** ^1.0.0
 
-**Author:** [Ricardo Morato Rocha](github.com/RicardoMorato)
+**Author:** [Ricardo Morato Rocha](https://github.com/RicardoMorato)
